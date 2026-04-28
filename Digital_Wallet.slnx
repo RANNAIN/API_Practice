@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DB/DB.csproj" Id="dcdcbc35-5efc-4fe0-86b0-f62f84078bb9" />
+  <Project Path="Digital_Wallet/Digital_Wallet.csproj" />
+</Solution>
